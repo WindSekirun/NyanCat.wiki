@@ -14,6 +14,10 @@ Same with general Log class, it divided five methods {i, v, d, w, e} and it indi
   * ```NyanCat.d(",", list);```
 * NyanCat.d(Object): Show object's toString()
   * ```NyanCat.d(1);```
+* NyanCat.d(Map): Show each elements in Map
+  * ```NyanCat.d(map);```
+* NyanCat.d(CharSequence, Map): Show each elements in Map, can be customize delimiter
+  * ```NyanCat.d(",", map);```
 
 Method w, e contains overloads below.
 
