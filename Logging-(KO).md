@@ -14,6 +14,10 @@ NyanCat 의 기본 기능인 Logger의 경우, NyanCat 클래스의 정적 메�
   * ```NyanCat.d(",", list);```
 * NyanCat.d(Object): 파라미터로 온 객체의 ```toString()``` 표시
   * ```NyanCat.d(1);```
+* NyanCat.d(Map): Map 내부에 있는 각 요소에 대해 표시
+  * ```NyanCat.d(map);```
+* NyanCat.d(CharSequence, Map): Map 내부에 있는 각 요소들에 대한 ```toString``` 표시, 구분자 변경 가능
+  * ```NyanCat.d(",", map);```
 
 w, e의 경우 아래의 오버로드도 포함됩니다.
 
