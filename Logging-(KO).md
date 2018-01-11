@@ -18,6 +18,14 @@ NyanCat 의 기본 기능인 Logger의 경우, NyanCat 클래스의 정적 메�
   * ```NyanCat.d(map);```
 * NyanCat.d(CharSequence, Map): Map 내부에 있는 각 요소들에 대한 ```toString``` 표시, 구분자 변경 가능
   * ```NyanCat.d(",", map);```
+* NyanCat.d(Bundle): Bundle 내부에 있는 각 요소에 대해 표시
+  * ```NyanCat.d(bundle);```
+* NyanCat.d(CharSequence, Bundle): Bundle 내부에 있는 각 요소들에 대한 ```toString``` 표시, 구분자 변경 가능
+  * ```NyanCat.d(",", bundle);```
+* NyanCat.d(Intent): Intent 내부에 있는 각 요소에 대해 표시
+  * ```NyanCat.d(intent);```
+* NyanCat.d(CharSequence, Intent): Intent 내부에 있는 각 요소들에 대한 ```toString``` 표시, 구분자 변경 가능
+  * ```NyanCat.d(",", intent);```
 
 w, e의 경우 아래의 오버로드도 포함됩니다.
 
