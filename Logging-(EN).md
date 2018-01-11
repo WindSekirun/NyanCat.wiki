@@ -18,6 +18,14 @@ Same with general Log class, it divided five methods {i, v, d, w, e} and it indi
   * ```NyanCat.d(map);```
 * NyanCat.d(CharSequence, Map): Show each elements in Map, can be customize delimiter
   * ```NyanCat.d(",", map);```
+* NyanCat.d(Bundle): Show each elements in Bundle
+  * ```NyanCat.d(bundle);```
+* NyanCat.d(CharSequence, Bundle): Show each elements in Bundle, can be customize delimiter
+  * ```NyanCat.d(",", bundle);```
+* NyanCat.d(Intent): Show each elements in Intent
+  * ```NyanCat.d(intent);```
+* NyanCat.d(CharSequence, Intent): Show each elements in Intent, can be customize delimiter
+  * ```NyanCat.d(",", intent);```
 
 Method w, e contains overloads below.
 
